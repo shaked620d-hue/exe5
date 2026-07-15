@@ -2,7 +2,9 @@ import fs from 'fs/promises';
 import colors from 'colors';
 import { log } from 'console';
 
-
+colors.setTheme({
+    customGreen: ['green', 'underline']
+});
 
 async function Products() {
     try
@@ -16,10 +18,14 @@ async function Products() {
       colors.magenta,
       colors.cyan
         ];
-    console.log('----print colorful products----');
-    products.forEach((product,i )=> {
-        const colorFunction = Colors[i % Colors.length];
-    console.log(colorFunction(product)); });
+     console.log('----print colorful products----');
+
+    products.forEach(product => {
+
+        console.log(product.customGreen);        
+
+    });
+
     }
     catch(err){
         console.error('שגיאה בקריאת הקובץ:', err);
