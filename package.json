@@ -1,0 +1,19 @@
+{
+  "name": "exe5",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "ex_5_1": "node ex_5_1.js",
+    "ex_5_2": "node ex_5_2.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "colors": "^1.4.0",
+    "left-pad": "^1.3.0",
+    "title-case": "^4.3.2"
+  }
+}
